@@ -1,0 +1,12 @@
+# PESPL roadmap
+- [x] Restore missing website pictures into local image folders and verify every page reference
+- [x] Improve Vercel-facing load speed with fast bundled fallbacks, fewer homepage requests and deferred below-fold images
+- [x] Current request: remove planning band, update contact details/map, add footer certification image and official About journey
+- [ ] Current request: update the product page with the official PESPL product information
+- [x] Phase 1: brand, layout, navigation, public pages, BIODRUM page
+- [ ] Phase 2: Supabase schema, auth, RLS, storage
+- [ ] Phase 3–4: move content to database, projects/credentials detail pages
+- [ ] Phase 5: admin CMS + CRM
+- [ ] Phase 6: enquiry server function, notifications, analytics, sitemap/redirects
+- [ ] Phase 7: security and responsive testing
+- Blocked on PESPL: legal name spelling, BIODRUM claims, 1 vs 5 KLD minimum, MBR/SBR offering, history/director bio, client logo permission, certificate validity

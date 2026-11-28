@@ -1,0 +1,1 @@
+update public.resources set publication_status='draft' where resource_type in ('brochure','catalogue');
